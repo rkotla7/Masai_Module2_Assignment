@@ -4,9 +4,9 @@
 
 | Field | Details |
 |---|---|
-| **Student Name** | [Your Name] |
-| **Student ID** | [Your Student ID] |
-| **GitHub Repository** | [https://github.com/yourusername/quickpay-fintech-case-study] |
+| **Student Name** | KOTLA RAJA RAVITEJA |
+| **Student ID** | bitsom_ftai_2601075 |
+| **GitHub Repository** | https://github.com/rkotla7/Masai_Module2_Assignment.git |
 
 ---
 
