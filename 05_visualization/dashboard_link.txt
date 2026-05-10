@@ -1,6 +1,6 @@
 QuickPay FinTech Operations Dashboard — Looker Studio
 
-Dashboard Link: https://lookerstudio.google.com/reporting/[YOUR-DASHBOARD-ID]
+Dashboard Link: https://datastudio.google.com/reporting/a310e893-dc5f-4b29-981c-796ea9ad12d4
 
 Instructions to build this dashboard:
 1. Go to https://lookerstudio.google.com
@@ -40,4 +40,3 @@ E) Filters:
    - Dropdown filter: gateway_region
    - Dropdown filter: merchant_name
 
-Note: Replace the URL above with your actual Looker Studio dashboard URL after publishing.
