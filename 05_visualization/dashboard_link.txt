@@ -1,0 +1,43 @@
+QuickPay FinTech Operations Dashboard — Looker Studio
+
+Dashboard Link: https://lookerstudio.google.com/reporting/[YOUR-DASHBOARD-ID]
+
+Instructions to build this dashboard:
+1. Go to https://lookerstudio.google.com
+2. Click "Create" → "Report"
+3. Add data sources:
+   - Upload: daily_summary.csv
+   - Upload: payment_method_breakdown.csv
+   - Upload: region_breakdown.csv
+   - Upload: merchant_performance_summary.csv
+   - Upload: reconciliation_report.csv
+
+Dashboard Sections:
+A) Headline KPIs (Scorecards):
+   - Total GMV: SUM(total_gmv) from daily_summary → $116,080.00
+   - Captured GMV: SUM(captured_gmv) from merchant_performance → $82,356.00
+   - Amount at Risk: $4,610.00 (from summary_metrics.json)
+   - Reconciliation Rate: 183/200 = 91.5% (matched / total)
+   - Success Rate: 63.33% (captured transactions)
+
+B) Trend View:
+   - Time series chart: daily_summary.csv
+   - X-axis: transaction_date
+   - Y-axis: total_gmv (bars) + successful_count (line)
+
+C) Breakdown Views:
+   - Pie chart: payment_method_breakdown.csv → transaction_count by payment_method
+   - Bar chart: region_breakdown.csv → total_gmv_usd by gateway_region
+
+D) Detailed Table:
+   - merchant_performance_summary.csv with all columns
+   - Columns: merchant_name, total_transactions, total_gmv_usd, captured_gmv_usd,
+              avg_risk_score, chargeback_count, chargeback_rate_pct, high_value_count
+
+E) Filters:
+   - Date range filter on transaction_date
+   - Dropdown filter: payment_method
+   - Dropdown filter: gateway_region
+   - Dropdown filter: merchant_name
+
+Note: Replace the URL above with your actual Looker Studio dashboard URL after publishing.
